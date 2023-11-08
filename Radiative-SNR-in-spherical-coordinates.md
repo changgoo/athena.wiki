@@ -5,6 +5,7 @@ Following commands will allow you clone the repository, compile, and run the sim
 ```
 git clone git@github.com:changgoo/athena.git athena_sn
 cd athena_sn
+git checkout snr
 ./configure.py  --prob=sne --coord=spherical_polar
 make clean
 make all -j
